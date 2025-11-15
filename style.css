@@ -1,0 +1,87 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+html{
+    height: 100%;
+    width: 100%;
+}
+#firstbox{
+    background-color: rgb(1, 1, 22);
+    height: 200px;
+    padding-top: 60px;
+}
+.first{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+    
+}
+.second{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    text-align: center;
+}
+#secondbox{
+    background-color: antiquewhite;
+    height: 150px;
+}
+.box2{
+    margin-left: 150px;
+    margin-right: 150px;
+    margin-top: 20px;
+    padding-top: 50px;
+    border-radius: 15px;
+}
+.third{
+    color: black;
+    text-align: center;
+    padding: 10px;
+}
+#thirdbox{
+    background-color: rgb(110, 255, 255);
+    height: 250px;
+}
+.forth{
+    text-align: center;
+    background-color: white;
+    margin-top: 10px;
+    margin-left: 300px;
+    margin-right: 300px;
+    border-radius: 5px;
+    padding: 10px;
+}
+#forthbox{
+    background-color: burlywood;
+    height: 350px;
+}
+.fifth{
+    text-align: center;
+    background-color: white;
+    margin-top: 10px;
+    margin-left: 400px;
+    margin-right: 400px;
+    border-radius: 5px;
+    padding: 10px;
+}
+#fifthbox{
+    background-color: rgb(224, 224, 103);
+    height: 350px;
+}
+#sixthbox{
+    background-color: cadetblue;
+    height: 350px;
+}
+#seventhbox{
+    background-color: rgb(1, 1, 22);
+    height: 50px;
+    margin-top: 10px;
+    text-align: center;
+    padding-top: 10px;
+}
+.sixth{
+    color: white;
+    font-family: 'Times New Roman', Times, serif;
+}
